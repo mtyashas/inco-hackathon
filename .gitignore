@@ -1,0 +1,21 @@
+# Claude Code / tooling local state (not part of the project)
+.claude/
+.remember/
+
+# Foundry
+contracts/cache/
+contracts/out/
+contracts/broadcast/*/31337/
+contracts/broadcast/**/dry-run/
+
+# Node
+node_modules/
+
+# Env / secrets
+.env
+.env.*
+!.env.example
+
+# Next.js (web/, once scaffolded)
+web/.next/
+web/out/
