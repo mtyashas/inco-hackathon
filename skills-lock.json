@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "skills": {
+    "lightning": {
+      "source": "Inco-fhevm/skills",
+      "sourceType": "github",
+      "skillPath": "skills/lightning/SKILL.md",
+      "computedHash": "adc5ee2fffdd468f98b5354952b7f8c71eb3f50a240d3d8d06265b897bf04e6a"
+    }
+  }
+}

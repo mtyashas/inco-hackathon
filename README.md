@@ -1,5 +1,6 @@
 # Dark Waters
 
+
 Fully onchain 2-player Battleship where board state is encrypted with [Inco Lightning](https://docs.inco.org). Neither player, nor anyone reading the chain, can see ship positions — hits and misses are computed directly on encrypted state, and only the result (hit/miss, win/loss) is ever revealed.
 
 Built for the **Inco x Megapot Summer Game Jam 2026** (Inco track).
@@ -42,7 +43,12 @@ Not yet scaffolded — see `CLAUDE.md` Phase 2.
 
 ## Deployed addresses
 
-Not yet deployed to Base Sepolia. Will be filled in once `contracts/script/Deploy.s.sol` runs against chain id `84532`.
+**Base Sepolia (chain id 84532)**
+
+- `DarkWaters`: [`0x4C5b47F85CC90773868266ACd8bCC51d2C514651`](https://sepolia.basescan.org/address/0x4C5b47F85CC90773868266ACd8bCC51d2C514651)
+- Deploy tx: [`0x023572fcfd3d29b8a9d8d7797f0625c9c9d27ae2775bb8b9713ff55b07aea24c`](https://sepolia.basescan.org/tx/0x023572fcfd3d29b8a9d8d7797f0625c9c9d27ae2775bb8b9713ff55b07aea24c)
+
+Full-game tx hashes (place → fire → win) to follow once a scripted playthrough is run against this deployment.
 
 ## Demo video
 
